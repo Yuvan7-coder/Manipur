@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Manipur</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(to right, #006400, #228b22);
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #333;
+    }
+    nav a {
+      color: white;
+      padding: 14px 20px;
+      text-decoration: none;
+      display: block;
+    }
+    nav a:hover {
+      background: #575757;
+    }
+    .container {
+      padding: 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .section {
+      margin-bottom: 40px;
+    }
+    .section h2 {
+      border-bottom: 3px solid #228b22;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+    .card:hover {
+      transform: scale(1.03);
+    }
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .card-content {
+      padding: 15px;
+    }
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to Manipur</h1>
+    <p>The Jewel of India’s Northeast</p>
+  </header>
+  <nav>
+    <a href="#history">History</a>
+    <a href="#culture">Culture</a>
+    <a href="#tourism">Tourism</a>
+    <a href="#food">Cuisine</a>
+    <a href="#sports">Sports</a>
+  </nav>
+     <div class="container">
+    
+    <section class="section" id="history">
+      <h2>History</h2>
+      <p>Manipur has a rich and diverse history, being one of the ancient kingdoms of Northeast India. Its recorded history
+        dates back over 2,000 years, with references to the Meitei kingdom in chronicles such as the Cheitharol Kumbaba. It
+        has been a land of warriors, rich culture, and traditions shaped by both indigenous practices and interactions with
+        neighboring regions.</p>
+      <p>In the 18th and 19th centuries, Manipur played a significant role in resisting Burmese invasions and later became a
+        princely state under British rule. It was also the site of fierce battles during World War II, notably the Battle of
+        Imphal in 1944, which marked a turning point in the Burma Campaign.</p>
+      <p>After India's independence, Manipur merged with the Indian Union in 1949 and became a full-fledged state in 1972,
+        preserving its unique identity while contributing to the cultural and political fabric of modern India.</p>
+      <div class="grid">
+        <div class="card">
+          <img src="https://i.pinimg.com/1200x/e6/3f/3e/e63f3ea1391f92a6d39f1edb77b83a26.jpg" alt="Kangla Fort">
+          <div class="card-content">
+            <h3>Kangla Fort</h3>
+            <p>Kangla Fort in Imphal was the traditional seat of the Meitei rulers and remains a symbol of Manipur’s royal
+              heritage.</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://i.pinimg.com/736x/bd/33/63/bd3363a6a8c2a26db7291931150cb74a.jpg" alt="Battle of Imphal">
+          <div class="card-content">
+            <h3>Battle of Imphal</h3>
+            <p>One of the decisive battles of World War II fought in Manipur, recognized for its historical importance
+              worldwide.</p>
+          </div>
+        </div>
+    </section>
+
+<section class="section" id="culture">
+      <h2>Culture</h2>
+      <div class="grid">
+        <div class="card">
+          <img src="https://i.pinimg.com/736x/29/ed/dd/29eddd11051a5c772b97304849ab6731.jpg" alt="Manipuri Dance">
+          <div class="card-content">
+            <h3>Manipuri Dance</h3>
+            <p>Famous for its graceful Ras Lila, Manipuri dance is one of the major classical dance forms of India.</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://i.pinimg.com/1200x/53/35/7a/53357ae25e39608ef834bc4febe33024.jpg" alt="Handloom">
+          <div class="card-content">
+            <h3>Handloom & Handicrafts</h3>
+            <p>Manipur is known for its unique handloom and handicraft items, especially its traditional textiles.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<section class="section" id="tourism">
+      <h2>Tourism</h2>
+      <div class="grid">
+        <div class="card">
+          <img src="https://i.pinimg.com/736x/f0/92/e9/f092e9ef840beeed8fc6419ba820c9d8.jpg" alt="Loktak Lake">
+          <div class="card-content">
+            <h3>Loktak Lake</h3>
+            <p>The largest freshwater lake in Northeast India, famous for its phumdis (floating islands).</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://i.pinimg.com/736x/69/78/87/6978876d444a0d4cdf82a9ea4c0ca270.jpg" alt="Kangla Fort">
+          <div class="card-content">
+            <h3>Kangla Fort</h3>
+            <p>A historic fort in Imphal, it served as the traditional seat of the Meitei rulers.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="food">
+      <h2>Cuisine</h2>
+      <p>Manipuri cuisine is simple, healthy, and organic. Dishes like Eromba (fermented fish with vegetables), Singju
+        (vegetable salad), and Chamthong (vegetable stew) are popular.</p>
+      <div class="grid">
+        <div class="card">
+          <img src="https://i.pinimg.com/736x/ed/da/52/edda5231a5ba49e03d5bb3fdfed5b480.jpg" alt="Eromba">
+          <div class="card-content">
+            <h3>Eromba</h3>
+            <p>A traditional dish made with boiled vegetables and fermented fish, mixed with chili and herbs.</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://i.pinimg.com/736x/e5/1e/ba/e51ebab524f0274c225bc46d72fe9236.jpg" alt="Singju">
+          <div class="card-content">
+            <h3>Singju</h3>
+            <p>A spicy vegetable salad often prepared with seasonal greens and herbs, seasoned with fermented fish.</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://i.pinimg.com/1200x/b3/3d/6e/b33d6e19a27322e150d263d14fbeb98d.jpg" alt="Chamthong">
+          <div class="card-content">
+            <h3>Chamthong</h3>
+            <p>A wholesome vegetable stew, cooked with mild spices and herbs, eaten with rice daily in Manipur.</p>
+          </div>
+        </div>
+        <div class="card">
+          <iframe src="https://www.youtube.com/embed/4GYErqzrWXw" title="Manipuri Cuisine" allowfullscreen></iframe>
+          <div class="card-content">
+            <h3>Manipuri Cuisine Video</h3>
+            <p>A video showcasing the preparation and flavors of Manipuri food.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  <section class="section" id="sports">
+<h2>Sports</h2>
+<p>Manipur is known as the powerhouse of sports in India. It has produced legends in football, boxing, weightlifting, and especially women’s sports. Polo, known locally as Sagol Kangjei, originated in Manipur.</p>
+<div class="grid">
+<div class="card">
+<img src="https://i.pinimg.com/736x/d7/2e/af/d72eaf0461d0f59861b87853a0e5f809.jpg" alt="Polo in Manipur">
+<div class="card-content">
+<h3>Polo (Sagol Kangjei)</h3>
+<p>Manipur is the birthplace of modern polo. The traditional form, Sagol Kangjei, is still played today.</p>
+</div>
+</div>
+<div class="card">
+<img src="https://i.pinimg.com/1200x/09/53/81/095381f129b1ad617ab9941eeaacc1f8.jpg" alt="Mary Kom">
+<div class="card-content">
+<h3>Mary Kom</h3>
+<p>Olympic boxer Mary Kom, a six-time world champion, hails from Manipur.</p>
+</div>
+</div>
+<div class="card">
+<img src="https://i.pinimg.com/736x/fb/fe/c3/fbfec37a0eee253c56142fcd9dcd9b0f.jpg" title="Mary Kom Documentary" allowfullscreen></iframe>
+<div class="card-content">
+<h3>Mary Kom Documentary</h3>
+<p>A glimpse into the life of Mary Kom, India’s boxing legend from Manipur.</p>
+</div>
+</div>
+<div class="card">
+
+<iframe src="https://www.youtube.com/embed/Xfj1y1EQp7U"  title="Polo in Manipur" allowfullscreen></iframe>
+
+<div class="card-content">
+<h3>Polo in Manipur</h3>
+<p>A video showcasing the traditional and modern aspects of Polo in Manipur.</p>
+</div>
+</div>
+</div>
+</section>
+</div>
+
+  <footer>
+    <p>&copy; 2025 Explore Manipur | Designed with ❤️</p>
+    <p>Email: yuvanlizz24@gmail.com</p> 
+    This webpage is made by Yuvan
+  </footer>
+</body>
+</html>
